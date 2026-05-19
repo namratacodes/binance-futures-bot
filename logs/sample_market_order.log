@@ -1,6 +1,0 @@
-2025-01-15 10:23:41 | INFO     | trading_bot | Logger initialised → logs/trading_bot_20250115_102341.log
-2025-01-15 10:23:41 | DEBUG    | trading_bot.client | BinanceClient initialised against https://testnet.binancefuture.com
-2025-01-15 10:23:41 | INFO     | trading_bot.orders | Submitting MARKET order: symbol=BTCUSDT side=BUY qty=0.001
-2025-01-15 10:23:41 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1736933021345}
-2025-01-15 10:23:41 | DEBUG    | trading_bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&timestamp=1736933021345&signature=... → status 200
-2025-01-15 10:23:41 | INFO     | trading_bot.client | Order placed → orderId=3946543210 status=FILLED executedQty=0.001 avgPrice=97842.50

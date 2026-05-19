@@ -1,6 +1,0 @@
-2025-01-15 10:31:05 | INFO     | trading_bot | Logger initialised → logs/trading_bot_20250115_103105.log
-2025-01-15 10:31:05 | DEBUG    | trading_bot.client | BinanceClient initialised against https://testnet.binancefuture.com
-2025-01-15 10:31:05 | INFO     | trading_bot.orders | Submitting LIMIT order: symbol=BTCUSDT side=SELL qty=0.001 price=100000 tif=GTC
-2025-01-15 10:31:05 | DEBUG    | trading_bot.client | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'price': '100000', 'timeInForce': 'GTC', 'timestamp': 1736933465912}
-2025-01-15 10:31:05 | DEBUG    | trading_bot.client | HTTP POST https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.001&price=100000&timeInForce=GTC&timestamp=1736933465912&signature=... → status 200
-2025-01-15 10:31:05 | INFO     | trading_bot.client | Order placed → orderId=3946543891 status=NEW executedQty=0 avgPrice=0

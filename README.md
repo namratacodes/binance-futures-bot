@@ -1,6 +1,6 @@
 # Binance Futures Testnet Trading Bot
 
-A clean, production-style Python CLI application that places orders on the **Binance USDT-M Futures Testnet** (`https://testnet.binancefuture.com`).
+A clean Python CLI application that places orders on the **Binance USDT-M Futures Testnet** (`https://testnet.binancefuture.com`).
 
 ---
 
@@ -54,7 +54,7 @@ trading_bot/
 ### 2. Clone / download this repo
 
 ```bash
-git clone https://github.com/<your-username>/binance-futures-bot.git
+git clone https://github.com/namratacodes/binance-futures-bot.git
 cd binance-futures-bot
 ```
 

@@ -246,3 +246,8 @@ requests>=2.31.0
 ```
 
 No `python-binance` or other Binance-specific library is used; all API calls are raw HMAC-signed REST requests for full transparency and minimal footprint.
+
+## License
+
+This project is for educational and portfolio purposes.
+
